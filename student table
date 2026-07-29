@@ -1,0 +1,103 @@
+
+
+CREATE TABLE student (
+    Student_id INTEGER PRIMARY KEY,
+    student_name VARCHAR(50),
+    age INTEGER,
+    city  VARCHAR(50) ,
+   marks  INTEGER
+);
+INSERT INTO student VALUES
+ (701, 'Binesh', 21, 'Hyderabad', 9.8),
+
+(710, 'Pallavi', 19, 'Yellandhu', 8.76),
+(734, 'Harshavardhan', 20, 'Khammam', 8.4),
+
+(736, 'Harika', 18, 'Kothegudem', 6.0),
+
+(737, 'Pravalika', 20, 'Khammam', 8.9),
+ (739, 'Janani', 21, 'Khammam', 8.5),
+
+(742, 'Chaitanya', 21, 'Kothegudem', 9.2),
+
+(744, 'Usha', 20, 'Mahabubabad', 9.4),
+
+(755, 'Meghana', 20, 'Khammam', 8.95),
+
+(758, 'Manju', 19, 'Khammam', 9.2);
+SELECT * FROM student;
+
+SELECT*FROM student;
+SELECT student_id,student_name,age,city,marks FROM student;
+SELECT * FROM student 
+WHERE marks>8.0;
+
+SELECT * FROM  student
+where age=20;
+SELECT * FROM  student
+where city='Hyderabad';
+SELECT * FROM  student
+where city='Hyderabad'AND marks>9.0;SELECT * FROM student
+WHERE city='Mahabubabad' OR 'Khammam';
+
+
+SELECT * FROM  student
+where city='Khammam'AND age=20;
+SELECT * FROM student
+WHERE city='Khammam' OR 'Mahabubabad';
+
+SELECT * FROM student
+WHERE age=20 OR city='Khammam';
+SELECT * FROM student
+WHERE marks BETWEEN 8.9 AND 9.8;
+SELECT * FROM student
+WHERE age BETWEEN 19 AND 22;
+
+SELECT * FROM student
+WHERE city IN ('Khammam','Kothegudem');
+
+
+
+SELECT * FROM student
+WHERE age IN (20,22);
+
+SELECT * FROM student
+WHERE student_name LIKE 'H%';
+SELECT * FROM student 
+WHERE student_name LIKE '%a';
+
+SELECT * FROM student 
+WHERE student_name LIKE '%sh%';
+
+SELECT * FROM student 
+WHERE city LIKE 'M%';
+SELECT * FROM student 
+ ORDER BY  marks;
+
+
+SELECT * FROM student 
+ ORDER BY  marks DESC;
+SELECT * FROM student 
+ ORDER BY  student_name ;
+SELECT * FROM student 
+ ORDER BY  age DESC ;
+
+SELECT * FROM student 
+ WHERE city='Hyderabad'AND marks>8.9 ;
+
+
+SELECT * FROM student 
+ WHERE city='Hyderabad' OR 'Khammam' AND age=20 ;
+
+
+SELECT * 
+ FROM student 
+ WHERE student_name LIKE 'H%' AND marks BETWEEN 7.8 AND 9.8 ;
+SELECT * FROM student 
+ORDER BY marks DESC
+LIMIT 3;
+
+
+
+
+
